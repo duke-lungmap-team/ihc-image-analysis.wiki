@@ -1,4 +1,4 @@
-# Brainstorming Major Goals & Concepts for Version 2.0
+### Brainstorming Major Goals & Concepts for Version 2.0
 
 Tags: [ontology] [pipeline] [ui]
 
